@@ -1,0 +1,5 @@
+{
+  "name": "LiveMeme - 实况图转表情包",
+  "description": "将您的实况照片(Live Photo)或视频转换为微信表情包，支持AI智能配文与编辑。",
+  "requestFramePermissions": []
+}
